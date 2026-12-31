@@ -25,5 +25,5 @@ All notable changes to StackLens. Versions follow [Semantic Versioning](https://
 - First release: Chrome/Edge (Manifest V3) extension that detects a site's technology stack locally from headers, cookie names, JavaScript globals and markup.
 - Popup and full report page grouped into four stack layers with a per-site stack silhouette, security header checks, performance snapshot, scan history, and JSON/Markdown/PDF export.
 
-[0.2.0]: https://github.com/i12hacku/StackLens/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/i12hacku/StackLens/releases/tag/v0.1.0
+[0.2.0]: https://github.com/pulithamohotti/StackLens/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/pulithamohotti/StackLens/releases/tag/v0.1.0

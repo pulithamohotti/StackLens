@@ -1,6 +1,6 @@
 # StackLens – Website Technology Detector
 
-[![Latest release](https://img.shields.io/github/v/release/i12hacku/StackLens?label=release)](https://github.com/i12hacku/StackLens/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/pulithamohotti/StackLens?label=release)](https://github.com/pulithamohotti/StackLens/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Manifest V3](https://img.shields.io/badge/manifest-v3-informational)
 
@@ -45,7 +45,7 @@ A browser extension for Chrome and Edge (Manifest V3) that shows what a website 
 
 ### From a release
 
-1. Download **Source code (zip)** from the [latest release](https://github.com/i12hacku/StackLens/releases/latest) and unzip it.
+1. Download **Source code (zip)** from the [latest release](https://github.com/pulithamohotti/StackLens/releases/latest) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and select the unzipped folder (the one containing `manifest.json`).
 4. Pin StackLens and open it on any website.
@@ -53,7 +53,7 @@ A browser extension for Chrome and Edge (Manifest V3) that shows what a website 
 ### From source
 
 ```bash
-git clone https://github.com/i12hacku/StackLens.git
+git clone https://github.com/pulithamohotti/StackLens.git
 ```
 
 Then load the folder as in steps 2–4. No build step is needed; the extension is plain ES modules.
@@ -171,7 +171,7 @@ See [`CHANGELOG.md`](CHANGELOG.md) for details.
 - [ ] Signature updates without publishing a new extension version
 - [ ] Chrome Web Store and Edge Add-ons listings
 
-Ideas and bug reports are welcome in [Issues](https://github.com/i12hacku/StackLens/issues).
+Ideas and bug reports are welcome in [Issues](https://github.com/pulithamohotti/StackLens/issues).
 
 ## License
 
